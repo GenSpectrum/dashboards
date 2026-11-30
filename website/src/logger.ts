@@ -9,10 +9,12 @@ const getLogger = (): Logger => {
     if (_logger === undefined) {
         const logPath = import.meta.env.LOG_DIR;
         const serverLogFile = `${logPath}/dashboards_website.log`;
+        // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment -- Winston declares Console as an interface extending TransportStream
         const transports: winston.transport[] = [new winston.transports.Console()];
 
         if (logPath !== undefined) {
             transports.push(
+                // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment -- DailyRotateFile extends TransportStream
                 new DailyRotateFile({
                     filename: serverLogFile,
                     zippedArchive: true,
