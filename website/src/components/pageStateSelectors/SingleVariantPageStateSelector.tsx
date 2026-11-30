@@ -16,7 +16,7 @@ export function SingleVariantPageStateSelector({
     enableAdvancedQueryFilter,
     lapisUrl,
 }: {
-    view: GenericSingleVariantView<OrganismConstants>;
+    view: Pick<GenericSingleVariantView<OrganismConstants>, 'organismConstants' | 'pageStateHandler'>;
     pageState: DatasetAndVariantData;
     setPageState: Dispatch<SetStateAction<DatasetAndVariantData>>;
     enableAdvancedQueryFilter: boolean;
