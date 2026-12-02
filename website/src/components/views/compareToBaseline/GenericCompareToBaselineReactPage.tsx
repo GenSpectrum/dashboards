@@ -4,11 +4,11 @@ import { type FC, useMemo } from 'react';
 import { GenericCompareToBaselineDataDisplay } from './GenericCompareToBaselineDataDisplay';
 import { type OrganismsConfig } from '../../../config';
 import { SingleVariantOrganismPageLayout } from '../../../layouts/OrganismPage/SingleVariantOrganismPageLayout.tsx';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { type OrganismViewKey, type OrganismWithViewKey, Routing } from '../../../views/routing';
 import { compareToBaselineViewKey } from '../../../views/viewKeys';
 import { CompareVariantsToBaselineStateSelector } from '../../pageStateSelectors/CompareVariantsToBaselineStateSelector';
 import { sanitizeForFilename } from '../compareSideBySide/toDownloadLink';
-import { usePageState } from '../usePageState.ts';
 
 export type GenericCompareToBaselineReactPageProps = {
     organism: OrganismWithViewKey<typeof compareToBaselineViewKey>;

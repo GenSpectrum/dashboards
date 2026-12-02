@@ -7,11 +7,11 @@ import type { OrganismsConfig } from '../../../config.ts';
 import { SingleVariantOrganismPageLayout } from '../../../layouts/OrganismPage/SingleVariantOrganismPageLayout.tsx';
 import { hasOnlyUndefinedValues } from '../../../util/hasOnlyUndefinedValues.ts';
 import { toDisplayName } from '../../../views/pageStateHandlers/PageStateHandler.ts';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { type OrganismViewKey, Routing } from '../../../views/routing.ts';
 import { SelectorHeadline } from '../../pageStateSelectors/SelectorHeadline.tsx';
 import { SingleVariantPageStateSelector } from '../../pageStateSelectors/SingleVariantPageStateSelector.tsx';
 import { sanitizeForFilename } from '../compareSideBySide/toDownloadLink.ts';
-import { usePageState } from '../usePageState.ts';
 
 export type CovidSingleVariantReactPageProps = {
     organismsConfig: OrganismsConfig;

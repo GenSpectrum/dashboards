@@ -7,11 +7,11 @@ import { SingleVariantOrganismPageLayout } from '../../../layouts/OrganismPage/S
 import { Organisms } from '../../../types/Organism';
 import { hasOnlyUndefinedValues } from '../../../util/hasOnlyUndefinedValues';
 import { toDisplayName } from '../../../views/pageStateHandlers/PageStateHandler';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { type OrganismViewKey, type OrganismWithViewKey, Routing } from '../../../views/routing';
 import { singleVariantViewKey } from '../../../views/viewKeys';
 import { SingleVariantPageStateSelector } from '../../pageStateSelectors/SingleVariantPageStateSelector';
 import { sanitizeForFilename } from '../compareSideBySide/toDownloadLink';
-import { usePageState } from '../usePageState.ts';
 
 export type GenericAnalyseSingleVariantReactPageProps = {
     organism: Exclude<OrganismWithViewKey<typeof singleVariantViewKey>, typeof Organisms.covid>;
