@@ -4,10 +4,10 @@ import { type FC, useMemo } from 'react';
 import { GenericSequencingEffortsDataDisplay } from './GenericSequencingEffortsDataDisplay';
 import { type OrganismsConfig } from '../../../config';
 import { SingleVariantOrganismPageLayout } from '../../../layouts/OrganismPage/SingleVariantOrganismPageLayout.tsx';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { type OrganismViewKey, type OrganismWithViewKey, Routing } from '../../../views/routing';
 import { sequencingEffortsViewKey } from '../../../views/viewKeys';
 import { SequencingEffortsPageStateSelector } from '../../pageStateSelectors/SequencingEffortsPageStateSelector';
-import { usePageState } from '../usePageState.ts';
 
 export type GenericSequencingEffortsReactPageProps = {
     organism: OrganismWithViewKey<typeof sequencingEffortsViewKey>;

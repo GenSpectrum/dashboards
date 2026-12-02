@@ -5,11 +5,11 @@ import { GenericCompareSideBySideDataDisplay } from './GenericCompareSideBySideD
 import { toDownloadLink } from './toDownloadLink';
 import { type OrganismsConfig } from '../../../config';
 import { OrganismViewPageLayout } from '../../../layouts/OrganismPage/OrganismViewPageLayout.tsx';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { type OrganismViewKey, type OrganismWithViewKey, Routing } from '../../../views/routing';
 import { compareSideBySideViewKey } from '../../../views/viewKeys';
 import { ApplyFilterButton } from '../../pageStateSelectors/ApplyFilterButton.tsx';
 import { CompareSideBySidePageStateSelector } from '../../pageStateSelectors/CompareSideBySidePageStateSelector';
-import { usePageState } from '../usePageState.ts';
 
 export type GenericCompareSideBySideReactPageProps = {
     organism: OrganismWithViewKey<typeof compareSideBySideViewKey>;
