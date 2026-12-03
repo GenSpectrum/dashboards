@@ -18,7 +18,7 @@ import {
     CollectionsOverviewPageStateHandler,
     type CollectionFilter,
 } from '../../../views/pageStateHandlers/CollectionsOverviewPageStateHandler.ts';
-import { usePageState } from '../../views/usePageState.ts';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { TagInput } from '../form/TagInput.tsx';
 
 export const CollectionsOverview = withQueryProvider(CollectionsOverviewInner);

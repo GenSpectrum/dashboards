@@ -19,10 +19,10 @@ import { Page } from '../../../types/pages.ts';
 import { wastewaterBreadcrumb } from '../../../types/wastewaterConfig';
 import { Loading } from '../../../util/Loading';
 import { WasapPageStateHandler } from '../../../views/pageStateHandlers/WasapPageStateHandler';
+import { usePageState } from '../../../views/pageStateHandlers/usePageState.ts';
 import { GsMutationsOverTime } from '../../genspectrum/GsMutationsOverTime';
 import { GsQueriesOverTime } from '../../genspectrum/GsQueriesOverTime.tsx';
 import { WasapPageStateSelector } from '../../pageStateSelectors/wasap/WasapPageStateSelector';
-import { usePageState } from '../usePageState.ts';
 
 const logger = getClientLogger('WasapPage');
 
