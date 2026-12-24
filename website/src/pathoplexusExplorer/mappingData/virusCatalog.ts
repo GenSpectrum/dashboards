@@ -50,6 +50,7 @@ export const VIRUS_GROUPS: readonly CatalogVirusGroup[] = [
                 levels: [{ column: 'genotype', label: 'Genotype' }],
                 geneOrder: ['N', 'P', 'V', 'C', 'M', 'F', 'H', 'L'],
             },
+            { table: 'mers', label: 'MERS-CoV' },
         ],
     },
     {
@@ -82,6 +83,7 @@ export const VIRUS_GROUPS: readonly CatalogVirusGroup[] = [
                 label: 'CCHF',
                 levels: [{ column: 'lineage_S', label: 'S-segment lineage' }],
             },
+            { table: 'oropouche', label: 'Oropouche virus' },
         ],
     },
     {
