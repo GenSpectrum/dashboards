@@ -61,7 +61,7 @@ describe('the pathogen tree', () => {
             'ebola_sudan',
             'ebola_bdbv',
         ]);
-        expect(pathogensOf(ALL, CATALOG)).toHaveLength(16);
+        expect(pathogensOf(ALL, CATALOG)).toHaveLength(18);
         expect(staticChildren(ALL, CATALOG)).toHaveLength(4);
     });
 
