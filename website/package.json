@@ -30,7 +30,7 @@
         "@genspectrum/dashboard-components": "^1.19.0",
         "@tanstack/react-query": "^5.108.2",
         "astro": "^7.4.13",
-        "axios": "^1.21.1",
+        "axios": "^1.22.0",
         "better-auth": "^1.7.27",
         "cookie": "^2.0.2",
         "d3-geo": "^3.1.1",
